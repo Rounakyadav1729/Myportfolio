@@ -101,7 +101,7 @@ export default function Home() {
               className="relative mx-auto h-80 w-72 overflow-hidden rounded-[2rem] border border-white/10 shadow-glow md:h-[420px] md:w-96"
             >
               {profile.image ? (
-                <img src={profile.image} alt={profile.name} className="h-half w-full object-cover" />
+                <img src={profile.image} alt={profile.name} className="h-full w-full object-cover" />
               ) : (
                 <PlaceholderPhoto name={profile.name} />
               )}
@@ -146,7 +146,7 @@ export default function Home() {
             <div className="card overflow-hidden">
               <div className="h-72">
                 {profile.image ? (
-                  <img src={profile.image} alt="" className="h-full w-full object-cover" />
+                  <img src={profile.image} alt="" className="h-half w-full object-cover" />
                 ) : (
                   <PlaceholderPhoto name={profile.name} />
                 )}

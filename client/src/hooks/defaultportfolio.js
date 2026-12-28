@@ -15,8 +15,8 @@ export const defaultPortfolio = {
     about:
       "I am a Computer Science Engineering student passionate about full stack development, backend technologies, cloud computing and AI.",
 
-    image: "/default-profile.jpg",
-    resumeUrl: "/default-resume.pdf",
+    image: "https://raw.githubusercontent.com/Rounakyadav1729/alltrials/refs/heads/main/My%20Image.png",
+    resumeUrl: "https://drive.google.com/file/d/1jfopl7780cFYpG_vpLNRbng6LYuOx6VE/view?usp=sharing",
 
     location: "India",
     email: "",

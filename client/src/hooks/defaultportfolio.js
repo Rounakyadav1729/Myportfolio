@@ -92,7 +92,7 @@ export const defaultPortfolio = {
         "Express",
         "MongoDB",
       ],
-      image: "https://github.com/Rounakyadav1729/alltrials/blob/main/Screenshot%202026-12-23%20213021.png?raw=true",
+      image: "https://raw.githubusercontent.com/Rounakyadav1729/alltrials/refs/heads/main/Screenshot%202026-12-23%20212428.png",
       githubUrl: "",
       liveUrl: "https://schoolclient-three.vercel.app/",
     },
@@ -128,10 +128,10 @@ export const defaultPortfolio = {
   ],
 
   // 5. EXPERIENCE
-  experience: [],
+  // experience: [],
 
   // 6. CERTIFICATIONS
-  certifications: [],
+  // certifications: [],
 
   // 7. SOCIAL LINKS
   social: [],

@@ -128,10 +128,10 @@ export const defaultPortfolio = {
   ],
 
   // 5. EXPERIENCE
-  // experience: [],
+  experience: [],
 
   // 6. CERTIFICATIONS
-  // certifications: [],
+  certifications: [],
 
   // 7. SOCIAL LINKS
   social: [],
